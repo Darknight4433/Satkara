@@ -1,0 +1,9 @@
+{
+    "Monday": ["Math Homework", "Science Project"],
+    "Tuesday": ["Coding Practice", "Football Training"],
+    "Wednesday": ["English Essay", "Art Class"],
+    "Thursday": ["History Revision", "Music Lesson"],
+    "Friday": ["Computer Lab", "Basketball"],
+    "Saturday": ["Family Time", "Reading"],
+    "Sunday": ["Relax", "Plan next week"]
+}
